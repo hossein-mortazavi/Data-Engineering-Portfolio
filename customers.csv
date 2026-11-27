@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,country
+1,Ada,Lovelace,ada@example.com,United Kingdom
+2,Alan,Turing,alan@example.com,United Kingdom
+3,Grace,Hopper,grace@example.com,United States
+4,Katherine,Johnson,katherine@example.com,United States
+5,Edsger,Dijkstra,edsger@example.com,Netherlands

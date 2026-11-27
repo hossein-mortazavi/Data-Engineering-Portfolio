@@ -23,29 +23,44 @@ CSV sources → Python extraction → cleaning and validation → PostgreSQL →
 - Docker-based local execution
 - Airflow DAG example
 
-## Repository structure
+## Repository Structure
 
 ```text
 01-etl-data-pipeline/
-├── data/raw/                 # Synthetic input CSV files
-├── data/processed/           # Generated transformed CSVs
-├── dags/etl_pipeline.py      # Airflow orchestration example
-├── docs/architecture.png
-├── sql/schema.sql
+│
+├── data/
+│   ├── raw/
+│   │   ├── customers.csv
+│   │   ├── products.csv
+│   │   └── orders.csv
+│   └── processed/
+│
 ├── src/
 │   ├── extract.py
 │   ├── transform_data.py
 │   └── data_loader.py
-├── tests/test_pipeline.py
+│
+├── sql/
+│   └── schema.sql
+│
+├── dags/
+│   └── etl_pipeline.py
+│
+├── tests/
+│   └── test_pipeline.py
+│
+├── docs/
+│   └── architecture.png
+│
 ├── etl_pipeline.py
 ├── requirements.txt
 ├── Dockerfile
 ├── docker-compose.yml
 ├── .env.example
 ├── .gitignore
+├── .dockerignore
 └── README.md
 ```
-
 ## Quick start with Docker
 
 ```bash
